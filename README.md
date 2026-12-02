@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/banner.png" alt="TrackPad"></p>
+
 # TrackPad
 
 Плеер-оверлей для Windows: переключает треки в Spotify и YouTube Music горячими клавишами, работает поверх игр.
@@ -7,6 +9,11 @@
 - Свои горячие клавиши
 - Языки: русский, English, Deutsch, українська
 - Локальный профиль (имя и аватар), приветствия по времени суток
+
+## Скриншоты
+
+<p align="center"><img src="docs/home.png" width="49%"> <img src="docs/design.png" width="49%"></p>
+<p align="center"><img src="docs/overlays.png" width="98%"></p>
 
 ## Запуск
 
