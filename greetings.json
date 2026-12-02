@@ -1,0 +1,146 @@
+{
+ "ru": {
+  "morning": [
+   "Доброе утро, {name}",
+   "С добрым утром, {name}! ☀️",
+   "Проснулся, {name}? Включаем бодрое",
+   "Новый день, новый плейлист, {name}",
+   "Кофе и музыка, {name}?"
+  ],
+  "day": [
+   "Добрый день, {name}",
+   "Привет, {name}! Что слушаем?",
+   "Как идёт день, {name}?",
+   "Время для хорошего трека, {name}",
+   "{name}, добавим энергии?"
+  ],
+  "evening": [
+   "Добрый вечер, {name}",
+   "С возвращением, {name} 👋",
+   "Вечерний вайб, {name}?",
+   "Пора расслабиться, {name}",
+   "Катка под музыку, {name}? 🎮"
+  ],
+  "night": [
+   "Доброй ночи, {name} 🌙",
+   "Не спится, {name}?",
+   "Ночной плейлист ждёт, {name}",
+   "Тихо, {name}, только ты и музыка",
+   "Ещё один трек и спать, {name}?"
+  ],
+  "any": [
+   "Рад видеть, {name}!",
+   "Йо, {name}! 🎧",
+   "Сделай погромче, {name}",
+   "Что сегодня в наушниках, {name}?"
+  ]
+ },
+ "en": {
+  "morning": [
+   "Good morning, {name}",
+   "Rise and shine, {name}! ☀️",
+   "Awake, {name}? Let's play something upbeat",
+   "New day, new playlist, {name}",
+   "Coffee and music, {name}?"
+  ],
+  "day": [
+   "Good afternoon, {name}",
+   "Hey {name}! What are we playing?",
+   "How's your day going, {name}?",
+   "Time for a good track, {name}",
+   "Need an energy boost, {name}?"
+  ],
+  "evening": [
+   "Good evening, {name}",
+   "Welcome back, {name} 👋",
+   "Evening vibes, {name}?",
+   "Time to relax, {name}",
+   "A match with music, {name}? 🎮"
+  ],
+  "night": [
+   "Good night, {name} 🌙",
+   "Can't sleep, {name}?",
+   "Your night playlist is waiting, {name}",
+   "Just you and the music, {name}",
+   "One more track, then bed, {name}?"
+  ],
+  "any": [
+   "Great to see you, {name}!",
+   "Yo, {name}! 🎧",
+   "Turn it up, {name}",
+   "What's in your headphones today, {name}?"
+  ]
+ },
+ "de": {
+  "morning": [
+   "Guten Morgen, {name}",
+   "Raus aus den Federn, {name}! ☀️",
+   "Wach, {name}? Zeit für etwas Flottes",
+   "Neuer Tag, neue Playlist, {name}",
+   "Kaffee und Musik, {name}?"
+  ],
+  "day": [
+   "Guten Tag, {name}",
+   "Hey {name}! Was hören wir?",
+   "Wie läuft dein Tag, {name}?",
+   "Zeit für einen guten Song, {name}",
+   "Ein bisschen Energie, {name}?"
+  ],
+  "evening": [
+   "Guten Abend, {name}",
+   "Willkommen zurück, {name} 👋",
+   "Abendstimmung, {name}?",
+   "Zeit zum Entspannen, {name}",
+   "Eine Runde mit Musik, {name}? 🎮"
+  ],
+  "night": [
+   "Gute Nacht, {name} 🌙",
+   "Kannst du nicht schlafen, {name}?",
+   "Deine Nacht-Playlist wartet, {name}",
+   "Nur du und die Musik, {name}",
+   "Noch ein Song und dann ins Bett, {name}?"
+  ],
+  "any": [
+   "Schön, dich zu sehen, {name}!",
+   "Yo, {name}! 🎧",
+   "Dreh lauter, {name}",
+   "Was läuft heute auf deinen Kopfhörern, {name}?"
+  ]
+ },
+ "uk": {
+  "morning": [
+   "Доброго ранку, {name}",
+   "З добрим ранком, {name}! ☀️",
+   "Прокинувся, {name}? Вмикаємо бадьоре",
+   "Новий день, новий плейлист, {name}",
+   "Кава й музика, {name}?"
+  ],
+  "day": [
+   "Добрий день, {name}",
+   "Привіт, {name}! Що слухаємо?",
+   "Як минає день, {name}?",
+   "Час для гарного треку, {name}",
+   "{name}, додамо енергії?"
+  ],
+  "evening": [
+   "Добрий вечір, {name}",
+   "З поверненням, {name} 👋",
+   "Вечірній вайб, {name}?",
+   "Час відпочити, {name}",
+   "Катка під музику, {name}? 🎮"
+  ],
+  "night": [
+   "Доброї ночі, {name} 🌙",
+   "Не спиться, {name}?",
+   "Нічний плейлист чекає, {name}",
+   "Тиша, {name}, лише ти й музика",
+   "Ще один трек і спати, {name}?"
+  ],
+  "any": [
+   "Радий бачити, {name}!",
+   "Йо, {name}! 🎧",
+   "Зроби гучніше, {name}",
+   "Що сьогодні в навушниках, {name}?"
+  ]
+ }
+}
