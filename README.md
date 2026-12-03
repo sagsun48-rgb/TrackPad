@@ -27,7 +27,7 @@ Requires Windows 10/11 and Python 3.10+.
 start.bat
 ```
 
-It installs the dependencies from `requirements.txt` and starts the app.
+It installs the dependencies from `requirements.txt` and starts the app. If Python is missing, it installs Python 3.12 through winget, or opens the download page. Then just run `start.bat` again.
 
 Default hotkeys: `F6` previous, `F7` play/pause, `F8` next, `F9` hide overlay, `F10` show overlay. Change them in **Hotkeys**.
 
