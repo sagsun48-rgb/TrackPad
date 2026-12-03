@@ -23,7 +23,7 @@ from PySide6.QtGui import (QColor, QFont, QFontMetricsF, QGuiApplication, QIcon,
 from PySide6.QtWidgets import (QApplication, QGraphicsBlurEffect, QGraphicsPixmapItem, QGraphicsScene, QMenu,
                                QSystemTrayIcon, QWidget)
 
-BASE = Path(__file__).resolve().parent
+BASE = Path(getattr(sys, "_MEIPASS", None) or Path(__file__).resolve().parent)
 IS_WIN = sys.platform == "win32"
 
 TR = {
@@ -1023,10 +1023,14 @@ def main():
     os._exit(code)  # the stdin reader thread may still be blocked; skip interpreter teardown
 
 
-if __name__ == "__main__":
+def run():
     try:
         main()
     except Exception:
         import traceback
         log(traceback.format_exc())
         raise
+
+
+if __name__ == "__main__":
+    run()

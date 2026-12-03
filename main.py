@@ -16,7 +16,8 @@ import traceback
 from datetime import datetime, timezone
 from pathlib import Path
 
-BASE = Path(__file__).resolve().parent
+FROZEN = bool(getattr(sys, "frozen", False))  # running as a PyInstaller TrackPad.exe
+BASE = Path(getattr(sys, "_MEIPASS", None) or Path(__file__).resolve().parent)
 IS_WIN = sys.platform == "win32"
 DATA = Path(os.environ.get("TRACKPAD_DATA") or Path(os.environ.get("APPDATA") or Path.home()) / "TrackPad")
 CONFIG, STATS, RECENT, COVERS = DATA / "config.json", DATA / "stats.json", DATA / "recent.json", DATA / "covers"
@@ -227,11 +228,12 @@ def set_autostart(enabled):
     exe = Path(sys.executable)
     if exe.name.lower() == "python.exe" and exe.with_name("pythonw.exe").exists():
         exe = exe.with_name("pythonw.exe")
+    command = f'"{exe}" --tray' if FROZEN else f'"{exe}" "{BASE / "main.py"}" --tray'
     try:
         with winreg.OpenKey(winreg.HKEY_CURRENT_USER, r"Software\Microsoft\Windows\CurrentVersion\Run", 0,
                             winreg.KEY_SET_VALUE) as key:
             if enabled:
-                winreg.SetValueEx(key, "TrackPad", 0, winreg.REG_SZ, f'"{exe}" "{BASE / "main.py"}" --tray')
+                winreg.SetValueEx(key, "TrackPad", 0, winreg.REG_SZ, command)
             else:
                 try:
                     winreg.DeleteValue(key, "TrackPad")
@@ -603,11 +605,12 @@ class App:
             exe = Path(sys.executable)
             if IS_WIN and exe.name.lower() == "python.exe" and exe.with_name("pythonw.exe").exists():
                 exe = exe.with_name("pythonw.exe")
+            helper_cmd = [str(exe), "--overlay"] if FROZEN else [str(exe), str(BASE / "overlay.py")]
             try:
                 DATA.mkdir(parents=True, exist_ok=True)
                 with open(HELPER_LOG, "a", encoding="utf-8") as err:
                     self.helper = subprocess.Popen(
-                        [str(exe), str(BASE / "overlay.py")], cwd=str(BASE), stdin=subprocess.PIPE,
+                        helper_cmd, cwd=str(BASE), stdin=subprocess.PIPE,
                         stdout=subprocess.PIPE, stderr=err, creationflags=0x08000000 if IS_WIN else 0)
             except Exception as error:
                 self.helper = None
@@ -881,6 +884,10 @@ def main():
 
 
 if __name__ == "__main__":
+    if "--overlay" in sys.argv:  # TrackPad.exe starts itself as the overlay helper process
+        import overlay
+        overlay.run()
+        sys.exit(0)
     try:
         main()
     except Exception:

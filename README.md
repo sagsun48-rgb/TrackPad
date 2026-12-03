@@ -19,7 +19,13 @@ A music overlay for Windows. Skip tracks and play/pause Spotify and YouTube Musi
 <p align="center"><img src="docs/design.png" width="49%"> <img src="docs/profile.png" width="49%"></p>
 <p align="center"><img src="docs/overlays.png" width="98%"></p>
 
-## Run
+## Download (no Python needed)
+
+Grab `TrackPad-windows.zip` from the **Releases** page, unzip it and run `TrackPad.exe`.
+
+Windows may show a SmartScreen warning because the app is not code-signed. Click **More info → Run anyway**.
+
+## Run from source
 
 Requires Windows 10/11 and Python 3.10+.
 
@@ -34,6 +40,12 @@ Default hotkeys: `F6` previous, `F7` play/pause, `F8` next, `F9` hide overlay, `
 ## Data and logs
 
 Stored in `%APPDATA%\TrackPad`: `config.json`, `log.txt`, `overlay.log`, `webview.log`. If something goes wrong, `log.txt` says why.
+
+## Build TrackPad.exe
+
+On GitHub: **Actions → Build TrackPad.exe → Run workflow** builds it on a Windows runner, and the zip appears under *Artifacts*. Pushing a tag like `v3.1` builds it and publishes it as a Release.
+
+Locally on Windows: double-click `build_exe.bat`. The app ends up in `dist\TrackPad\TrackPad.exe`.
 
 ## Build the UI
 

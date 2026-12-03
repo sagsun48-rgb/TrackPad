@@ -17,7 +17,13 @@
 <p align="center"><img src="docs/home_ru.png" width="49%"> <img src="docs/design_ru.png" width="49%"></p>
 <p align="center"><img src="docs/overlays_ru.png" width="98%"></p>
 
-## Запуск
+## Скачать без Python
+
+Скачай `TrackPad-windows.zip` на странице **Releases**, распакуй и запусти `TrackPad.exe`.
+
+Windows может показать предупреждение SmartScreen, потому что приложение не подписано. Нажми **Подробнее → Выполнить в любом случае**.
+
+## Запуск из исходников
 
 Нужен Python 3.10+ на Windows 10/11.
 
@@ -30,6 +36,12 @@ start.bat
 ## Данные и логи
 
 `%APPDATA%\TrackPad`: `config.json`, `log.txt`, `overlay.log`, `webview.log`.
+
+## Сборка TrackPad.exe
+
+На GitHub: **Actions → Build TrackPad.exe → Run workflow** соберёт exe на Windows, архив появится в *Artifacts*. Если отправить тег вида `v3.1`, сборка опубликуется как Release.
+
+Локально на Windows: дважды щёлкни `build_exe.bat`. Готовое приложение будет в `dist\TrackPad\TrackPad.exe`.
 
 ## Сборка интерфейса
 
